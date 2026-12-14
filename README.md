@@ -1,4 +1,4 @@
-# big_data
+# python-data-processing-exercises
 
 以 Python 練習文字計數、Map／Reduce、MongoDB 與資料視覺化的課程專案。
 
@@ -21,4 +21,4 @@
 
 本文件依公開主分支的目錄、既有文件與可讀取原始碼整理。上述指令與操作流程尚待實際環境驗證。
 
-[GitHub 專案](https://github.com/southdog0311/big_data)
+[GitHub 專案](https://github.com/southdog0311/python-data-processing-exercises)
